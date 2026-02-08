@@ -1,0 +1,1 @@
+<?php namespace App\Models; use CodeIgniter\Model; class LoanModel extends Model { protected $table = 'loans'; protected $allowedFields = ['user_id', 'item_id', 'peminjam_name', 'peminjam_kelas', 'jam_mulai', 'jam_selesai', 'status_peminjaman']; protected $useTimestamps = true; }
